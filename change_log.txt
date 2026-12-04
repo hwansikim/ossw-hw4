@@ -1,0 +1,1 @@
+[Fri Dec  4 17:16:36 KST 2026] chmod 500 private.sh -> -r-x------ 1 ksh ksh 29 Dec  4 17:13 /home/ksh/private.sh
